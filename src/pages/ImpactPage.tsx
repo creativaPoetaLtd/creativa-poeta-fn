@@ -253,7 +253,7 @@ const ImpactPage = () => {
           provider: {
             "@type": "Organization",
             name: "Creativa Poeta",
-            url: "https://creativapoeta.com",
+            url: "https://creativapoeta.be",
           },
           serviceType: "Digital support for social impact projects",
           areaServed: "Worldwide",
@@ -516,7 +516,7 @@ const ImpactPage = () => {
               <button type="button" className="impact-button impact-button--primary" onClick={openApplication}>
                 {copy.apply}<ArrowRight size={18} aria-hidden="true" />
               </button>
-              <a className="impact-button impact-button--dark-outline" href="mailto:contact@creativapoeta.com?subject=Demande%20%E2%80%94%20Creativa%20Poeta%20Impact">
+              <a className="impact-button impact-button--dark-outline" href="mailto:contact@creativapoeta.be?subject=Demande%20%E2%80%94%20Creativa%20Poeta%20Impact">
                 <Mail size={18} aria-hidden="true" />{copy.emailTeam}
               </a>
             </div>

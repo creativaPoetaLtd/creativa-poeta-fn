@@ -6,20 +6,20 @@
       "Creativa Poeta helps businesses become easier to find, understand and contact by aligning websites, maps, social profiles and useful content.",
     keywords:
       "Creativa Poeta, website, local visibility, Google Maps, voice search, ChatGPT visibility, business website, digital présence",
-    url: "https://creativapoeta.com/",
+    url: "https://creativapoeta.be/",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
       name: "Creativa Poeta",
-      url: "https://creativapoeta.com",
-      logo: "https://creativapoeta.com/cp-logo.png",
+      url: "https://creativapoeta.be",
+      logo: "https://creativapoeta.be/cp-logo.png",
       description:
         "Creativa Poeta helps businesses become easier to find, understand and contact by aligning websites, maps, social profiles and useful content.",
       foundingDate: "2023",
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "customer service",
-        url: "https://creativapoeta.com/contact",
+        url: "https://creativapoeta.be/contact",
       },
       service: [
         {
@@ -57,7 +57,7 @@
         "Analysez votre site, vos maps, vos profils locaux et vos informations publiques pour savoir si vos clients et les outils IA peuvent vous trouver, vous comprendre et vous recommander.",
       keywords:
         "audit visibilité, Google Maps, visibilité locale, recherche vocale, ChatGPT, présence digitale, Creativa Poeta",
-      url: "https://creativapoeta.com/services/audit-visibilite",
+      url: "https://creativapoeta.be/services/audit-visibilite",
       structuredData: {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -78,7 +78,7 @@
         "Créez ou refondez un site clair qui devient la source officielle de votre entreprise pour vos clients, Google, les maps et les outils IA.",
       keywords:
         "site officiel entreprise, site vitrine clair, source officielle, site web local, site pour IA, Creativa Poeta",
-      url: "https://creativapoeta.com/services/site-officiel",
+      url: "https://creativapoeta.be/services/site-officiel",
       structuredData: {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -99,7 +99,7 @@
         "Alignez vos informations sur Google Maps, Apple Maps, Bing, vos profils locaux et vos réseaux pour aider les clients et les outils IA a vous trouver.",
       keywords:
         "visibilité locale, Google Maps, Apple Maps, Bing Places, recherche vocale, profils locaux, avis clients, Creativa Poeta",
-      url: "https://creativapoeta.com/services/visibilite-locale",
+      url: "https://creativapoeta.be/services/visibilite-locale",
       structuredData: {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -120,7 +120,7 @@
         "Créez des pages claires qui répondent aux vraies questions de vos clients et aident Google, les maps et les outils IA à comprendre votre entreprise.",
       keywords:
         "contenus utiles, questions clients, pages services, FAQ entreprise, visibilité IA, Google, ChatGPT, Creativa Poeta",
-      url: "https://creativapoeta.com/services/contenus-utiles",
+      url: "https://creativapoeta.be/services/contenus-utiles",
       structuredData: {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -141,7 +141,7 @@
         "Créez des assistants IA, GPT personnalisés, chatbots et agents simples adaptés à votre métier, vos contenus et vos clients.",
       keywords:
         "assistant IA, GPT personnalise, chatbot entreprise, agent IA, automatisation simple, Creativa Poeta",
-      url: "https://creativapoeta.com/services/ia-automatisation",
+      url: "https://creativapoeta.be/services/ia-automatisation",
       structuredData: {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -162,7 +162,7 @@
         "Depannage informatique, configuration d'appareils, aide aux démarches en ligne, sécurité et accompagnément numérique pas à pas.",
       keywords:
         "assistance numérique, depannage informatique, configuration appareil, aide technologie, accompagnément digital, Creativa Poeta",
-      url: "https://creativapoeta.com/services/assistance-numerique",
+      url: "https://creativapoeta.be/services/assistance-numerique",
       structuredData: {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -183,7 +183,7 @@
         "Create or improve a website so it becomes the official place where clients understand your services, contact details and answers.",
       keywords:
         "business website, website redesign, official business page, clear website, Creativa Poeta",
-      url: "https://creativapoeta.com/services/web-app",
+      url: "https://creativapoeta.be/services/web-app",
       structuredData: {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -204,7 +204,7 @@
         "Clarify your words, visuals and content so clients understand who you are, what you offer and why they should contact you.",
       keywords:
         "brand message, business content, visual identity, clear communication, Creativa Poeta",
-      url: "https://creativapoeta.com/services/graphic-design",
+      url: "https://creativapoeta.be/services/graphic-design",
       structuredData: {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -225,7 +225,7 @@
         "Create useful pages that answer précise client questions without empty or repetitive content.",
       keywords:
         "service pages, business FAQ, useful content, précise searches, content strategy",
-      url: "https://creativapoeta.com/services/content-writing",
+      url: "https://creativapoeta.be/services/content-writing",
       structuredData: {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -247,7 +247,7 @@
       "Introduce a business that needs digital services. Creativa Poeta delivers the project and normally rewards successful introductions at 10% of eligible revenue collected.",
     keywords:
       "Creativa Poeta client introduction program, introducer reward, commercial partner, earn 10 percent, digital services",
-    url: "https://creativapoeta.com/referral-partners",
+    url: "https://creativapoeta.be/referral-partners",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -257,7 +257,7 @@
       provider: {
         "@type": "Organization",
         name: "Creativa Poeta",
-        url: "https://creativapoeta.com",
+        url: "https://creativapoeta.be",
       },
       serviceType: "Client introduction program",
     },
@@ -269,7 +269,7 @@
       "Learn how to spot genuine digital needs, start a useful conversation and introduce a person or business to Creativa Poeta responsibly.",
     keywords:
       "client introducer guide, referral guide, find digital clients, business introduction, Creativa Poeta partner guide",
-    url: "https://creativapoeta.com/referral-partners/guide",
+    url: "https://creativapoeta.be/referral-partners/guide",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "HowTo",
@@ -291,13 +291,13 @@
       "Explore current opportunities at Creativa Poeta, join the client introduction program or send a spontaneous application for future digital projects.",
     keywords:
       "Creativa Poeta careers, digital jobs, spontaneous application, remote digital opportunities, client introducer",
-    url: "https://creativapoeta.com/career",
+    url: "https://creativapoeta.be/career",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "WebPage",
       name: "Creativa Poeta Careers",
       description: "Current career opportunities, independent client introduction program and spontaneous applications.",
-      about: { "@type": "Organization", name: "Creativa Poeta", url: "https://creativapoeta.com" },
+      about: { "@type": "Organization", name: "Creativa Poeta", url: "https://creativapoeta.be" },
     },
   },
 
@@ -306,7 +306,7 @@
     description:
       "Rules for valid client introductions, attribution, eligible revenue and reward payments in the Creativa Poeta program.",
     keywords: "client introduction terms, reward terms, Creativa Poeta program",
-    url: "https://creativapoeta.com/referral-program-terms",
+    url: "https://creativapoeta.be/referral-program-terms",
   },
 
   partnership: {
@@ -315,7 +315,7 @@
       "Partner with Creativa Poeta to extend delivery capacity in web development, design, AI, content and digital visibility without growing your team.",
     keywords:
       "Creativa Poeta partnership, white label web development, agency partner, AI delivery partner, design partner, digital delivery team",
-    url: "https://creativapoeta.com/partnership",
+    url: "https://creativapoeta.be/partnership",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -325,7 +325,7 @@
       provider: {
         "@type": "Organization",
         name: "Creativa Poeta",
-        url: "https://creativapoeta.com",
+        url: "https://creativapoeta.be",
       },
       serviceType: "Digital delivery partnership",
     },
@@ -337,13 +337,13 @@
       "Contact Creativa Poeta to improve your website, local visibility, maps, social profiles and business content.",
     keywords:
       "contact Creativa Poeta, website help, local visibility help, business digital présence",
-    url: "https://creativapoeta.com/contact",
+    url: "https://creativapoeta.be/contact",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "ContactPage",
       name: "Contact Creativa Poeta",
       description: "Contact page for Creativa Poeta.",
-      url: "https://creativapoeta.com/contact",
+      url: "https://creativapoeta.be/contact",
     },
   },
 
@@ -353,7 +353,7 @@
       "Start a project with Creativa Poeta: website, official page, local visibility, content or platform alignment.",
     keywords:
       "start project, business website, local visibility, official page, Creativa Poeta",
-    url: "https://creativapoeta.com/start-project",
+    url: "https://creativapoeta.be/start-project",
   },
 
   thankYou: {
@@ -361,7 +361,7 @@
     description:
       "Thank you for contacting Creativa Poeta. We will get back to you soon.",
     keywords: "thank you, Creativa Poeta",
-    url: "https://creativapoeta.com/thank-you",
+    url: "https://creativapoeta.be/thank-you",
   },
 };
 

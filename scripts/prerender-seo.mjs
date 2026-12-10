@@ -8,7 +8,7 @@ const baseHtml = fs
   .readFileSync(baseHtmlPath, "utf8")
   .replace(/<div id="root">[\s\S]*?<\/body>/i, '<div id="root"></div>\n</body>');
 
-const siteUrl = "https://creativapoeta.com";
+const siteUrl = "https://creativapoeta.be";
 const imageUrl = `${siteUrl}/cp-logo.png`;
 const generatedAt = new Date().toISOString().slice(0, 10);
 const brandSameAs = [
@@ -295,7 +295,7 @@ async function fetchPublishedBlogs() {
 const publishedBlogs = await fetchPublishedBlogs();
 const marketHosts = {
   global: {
-    baseUrl: "https://creativapoeta.com",
+    baseUrl: "https://creativapoeta.be",
     locales: ["en"],
     hreflang: {
       en: "en",
@@ -305,7 +305,7 @@ const marketHosts = {
     brandSuffix: "",
   },
   be: {
-    baseUrl: "https://be.creativapoeta.com",
+    baseUrl: "https://be.creativapoeta.be",
     locales: ["fr", "nl"],
     hreflang: {
       fr: "fr-BE",
@@ -316,7 +316,7 @@ const marketHosts = {
     brandSuffix: "Belgique",
   },
   fr: {
-    baseUrl: "https://fr.creativapoeta.com",
+    baseUrl: "https://fr.creativapoeta.be",
     locales: ["fr"],
     hreflang: {
       fr: "fr-FR",
@@ -326,7 +326,7 @@ const marketHosts = {
     brandSuffix: "France",
   },
   rw: {
-    baseUrl: "https://rw.creativapoeta.com",
+    baseUrl: "https://rw.creativapoeta.be",
     locales: ["fr", "en"],
     hreflang: {
       fr: "fr-RW",
@@ -337,7 +337,7 @@ const marketHosts = {
     brandSuffix: "Rwanda",
   },
   nl: {
-    baseUrl: "https://nl.creativapoeta.com",
+    baseUrl: "https://nl.creativapoeta.be",
     locales: ["nl"],
     hreflang: {
       nl: "nl-NL",
@@ -2177,7 +2177,7 @@ function writeSitemapFiles() {
         return `  <url>
     <loc>${config.baseUrl}${locPath}</loc>
 ${alternates}
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://creativapoeta.com${pagePath || "/"}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://creativapoeta.be${pagePath || "/"}" />
     <lastmod>${generatedAt}</lastmod>
     <changefreq>${pagePath ? "monthly" : "weekly"}</changefreq>
     <priority>${pagePath ? "0.8" : "1.0"}</priority>

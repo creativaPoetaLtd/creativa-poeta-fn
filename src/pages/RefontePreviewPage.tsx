@@ -72,7 +72,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "Creativa Poeta",
-  url: "https://creativapoeta.com",
+  url: "https://creativapoeta.be",
   description:
     "Creativa Poeta aide les entreprises à être plus faciles a trouver, comprendre et contacter dans Google, les maps, les recherches vocales et les moteurs IA.",
   serviceType: [
@@ -93,8 +93,8 @@ const RefontePreviewPage = () => {
       <SEOHead
         title={homeContentFr.metadata.title}
         description={homeContentFr.metadata.description}
-        url="https://creativapoeta.com/refonte"
-        image="https://creativapoeta.com/poeta.jpeg"
+        url="https://creativapoeta.be/refonte"
+        image="https://creativapoeta.be/poeta.jpeg"
         locale="fr_BE"
         structuredData={structuredData}
       />

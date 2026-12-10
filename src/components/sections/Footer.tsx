@@ -246,7 +246,7 @@ function Footer() {
                 <Link className="rounded-lg border border-white/10 p-3 text-slate-200 hover:border-[#6686ff] hover:text-white" to={linkPath("/impact/comment-ca-marche")}>{impactFooter.how}</Link>
                 <Link className="rounded-lg border border-white/10 p-3 text-slate-200 hover:border-[#6686ff] hover:text-white" to={linkPath("/impact/conditions")}>{impactFooter.conditions}</Link>
                 <Link className="rounded-lg border border-white/10 p-3 text-slate-200 hover:border-[#6686ff] hover:text-white" to={linkPath("/impact/candidature")}>{impactFooter.apply}</Link>
-                <a className="rounded-lg border border-white/10 p-3 text-slate-200 hover:border-[#b8ef45] hover:text-white" href="mailto:contact@creativapoeta.com?subject=Soutenir%20Creativa%20Poeta%20Impact">{impactFooter.support}</a>
+                <a className="rounded-lg border border-white/10 p-3 text-slate-200 hover:border-[#b8ef45] hover:text-white" href="mailto:contact@creativapoeta.be?subject=Soutenir%20Creativa%20Poeta%20Impact">{impactFooter.support}</a>
               </div>
             </div>
           </section>

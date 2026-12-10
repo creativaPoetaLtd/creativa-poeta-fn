@@ -302,7 +302,7 @@ const KnowledgePage = () => {
   const locale = getCurrentLocale(market) as LocaleKey;
   const copy = copyByLocale[locale] ?? copyByLocale.fr;
   const pageUrl =
-    typeof window === "undefined" ? "https://creativapoeta.com/knowledge" : window.location.href;
+    typeof window === "undefined" ? "https://creativapoeta.be/knowledge" : window.location.href;
 
   const structuredData = {
     "@context": "https://schema.org",

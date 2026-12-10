@@ -9,8 +9,8 @@ Disallow: /thank-you
 Disallow: /thank-you-for-applying
 
 # Sitemap location
-Sitemap: https://creativapoeta.com/sitemap.xml
+Sitemap: https://creativapoeta.be/sitemap.xml
 
 # AI-readable site summary
-Llms-Txt: https://creativapoeta.com/llms.txt
-Llms-Full: https://creativapoeta.com/llms-full.txt
+Llms-Txt: https://creativapoeta.be/llms.txt
+Llms-Full: https://creativapoeta.be/llms-full.txt

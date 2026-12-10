@@ -13,35 +13,35 @@ async function run(url, userAgent = "Googlebot") {
   );
 }
 
-const globalAnswers = await run("https://creativapoeta.com/answers");
+const globalAnswers = await run("https://creativapoeta.be/answers");
 assert(globalAnswers instanceof URL);
-assert.equal(globalAnswers.href, "https://creativapoeta.com/answers/index.html");
+assert.equal(globalAnswers.href, "https://creativapoeta.be/answers/index.html");
 
-const globalQuery = await run("https://creativapoeta.com/contact?source=test");
+const globalQuery = await run("https://creativapoeta.be/contact?source=test");
 assert(globalQuery instanceof URL);
-assert.equal(globalQuery.href, "https://creativapoeta.com/contact/index.html?source=test");
+assert.equal(globalQuery.href, "https://creativapoeta.be/contact/index.html?source=test");
 
-const trailingSlash = await run("https://creativapoeta.com/answers/");
+const trailingSlash = await run("https://creativapoeta.be/answers/");
 assert(trailingSlash instanceof Response);
 assert.equal(trailingSlash.status, 301);
-assert.equal(trailingSlash.headers.get("location"), "https://creativapoeta.com/answers");
+assert.equal(trailingSlash.headers.get("location"), "https://creativapoeta.be/answers");
 
-const localeRedirect = await run("https://creativapoeta.com/fr/services/content-writing");
+const localeRedirect = await run("https://creativapoeta.be/fr/services/content-writing");
 assert(localeRedirect instanceof Response);
 assert.equal(localeRedirect.status, 301);
 assert.equal(
   localeRedirect.headers.get("location"),
-  "https://fr.creativapoeta.com/services/content-writing"
+  "https://fr.creativapoeta.be/services/content-writing"
 );
 
-const marketPage = await run("https://fr.creativapoeta.com/services/content-writing");
+const marketPage = await run("https://fr.creativapoeta.be/services/content-writing");
 assert(marketPage instanceof URL);
 assert.equal(
   marketPage.href,
-  "https://fr.creativapoeta.com/__markets/fr/services/content-writing/index.html"
+  "https://fr.creativapoeta.be/__markets/fr/services/content-writing/index.html"
 );
 
-const ignoredSitemap = await run("https://creativapoeta.com/sitemap.xml");
+const ignoredSitemap = await run("https://creativapoeta.be/sitemap.xml");
 assert.equal(ignoredSitemap, undefined);
 
 const previewPartnership = await run(
@@ -63,9 +63,19 @@ assert.equal(
   "https://deploy-preview-35--creativapoeta.netlify.app/partnership"
 );
 
-const humanGeoRedirect = await run("https://creativapoeta.com/answers", "Mozilla/5.0");
+const humanGeoRedirect = await run("https://creativapoeta.be/answers", "Mozilla/5.0");
 assert(humanGeoRedirect instanceof Response);
 assert.equal(humanGeoRedirect.status, 302);
-assert.equal(humanGeoRedirect.headers.get("location"), "https://be.creativapoeta.com/answers");
+assert.equal(humanGeoRedirect.headers.get("location"), "https://be.creativapoeta.be/answers");
 
 console.log("Market rewrite checks passed.");
+
+for (const [oldHost, newHost] of [["creativapoeta.com", "creativapoeta.be"], ["www.creativapoeta.com", "creativapoeta.be"], ["be.creativapoeta.com", "be.creativapoeta.be"], ["fr.creativapoeta.com", "fr.creativapoeta.be"], ["nl.creativapoeta.com", "nl.creativapoeta.be"], ["rw.creativapoeta.com", "rw.creativapoeta.be"], ["www.creativapoeta.be", "creativapoeta.be"]]) {
+  const result = await run(`https://${oldHost}/art/selection?source=legacy`);
+  assert(result instanceof Response);
+  assert.equal(result.status, 301);
+  assert.equal(result.headers.get("location"), `https://${newHost}/art/selection?source=legacy`);
+}
+const admin = await run("https://creativapoeta.be/secure-admin-dashboard-2024/cp-art", "Mozilla/5.0");
+assert.equal(admin, undefined);
+console.log("Domain migration redirects preserve paths, queries and administrator access.");

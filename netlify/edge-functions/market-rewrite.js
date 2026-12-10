@@ -1,22 +1,27 @@
 const hostToMarket = {
-  "be.creativapoeta.com": "be",
-  "fr.creativapoeta.com": "fr",
-  "rw.creativapoeta.com": "rw",
-  "nl.creativapoeta.com": "nl",
+  "be.creativapoeta.be": "be",
+  "fr.creativapoeta.be": "fr",
+  "rw.creativapoeta.be": "rw",
+  "nl.creativapoeta.be": "nl",
 };
 
 const hostRedirects = {
-  "creativapoeta.be": "be.creativapoeta.com",
-  "www.creativapoeta.be": "be.creativapoeta.com",
-  "www.creativapoeta.com": "creativapoeta.com",
+  "www.creativapoeta.be": "creativapoeta.be",
+  // These only work while the previous domains still resolve to this site.
+  "creativapoeta.com": "creativapoeta.be",
+  "www.creativapoeta.com": "creativapoeta.be",
+  "be.creativapoeta.com": "be.creativapoeta.be",
+  "fr.creativapoeta.com": "fr.creativapoeta.be",
+  "rw.creativapoeta.com": "rw.creativapoeta.be",
+  "nl.creativapoeta.com": "nl.creativapoeta.be",
 };
 
-const globalHosts = new Set(["creativapoeta.com"]);
+const globalHosts = new Set(["creativapoeta.be"]);
 
 const globalLocaleRedirectHosts = {
-  fr: "fr.creativapoeta.com",
-  nl: "nl.creativapoeta.com",
-  rw: "rw.creativapoeta.com",
+  fr: "fr.creativapoeta.be",
+  nl: "nl.creativapoeta.be",
+  rw: "rw.creativapoeta.be",
 };
 
 const legacyPathRedirects = {
@@ -26,10 +31,10 @@ const legacyPathRedirects = {
 };
 
 const countryToHost = {
-  BE: "be.creativapoeta.com",
-  FR: "fr.creativapoeta.com",
-  RW: "rw.creativapoeta.com",
-  NL: "nl.creativapoeta.com",
+  BE: "be.creativapoeta.be",
+  FR: "fr.creativapoeta.be",
+  RW: "rw.creativapoeta.be",
+  NL: "nl.creativapoeta.be",
 };
 
 const marketLocales = {

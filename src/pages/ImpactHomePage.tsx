@@ -160,7 +160,7 @@ const ImpactHomePage = () => {
         <section className="impact-section impact-section--lilac">
           <div className="impact-shell impact-support">
             <div><p className="impact-kicker">Creativa Poeta Impact</p><h2>{ui.supportTitle}</h2><p>{ui.supportText}</p></div>
-            <div className="impact-support__actions"><a className="impact-button" href="mailto:contact@creativapoeta.com?subject=Soutenir%20Creativa%20Poeta%20Impact"><Heart size={17} />{ui.supportAction}</a></div>
+            <div className="impact-support__actions"><a className="impact-button" href="mailto:contact@creativapoeta.be?subject=Soutenir%20Creativa%20Poeta%20Impact"><Heart size={17} />{ui.supportAction}</a></div>
           </div>
         </section>
 

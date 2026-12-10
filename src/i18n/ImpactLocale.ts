@@ -267,7 +267,7 @@ const fr: ImpactCopy = {
     successTitle: "Votre projet est bien arrivé.",
     successText: "Merci de nous avoir présenté votre mission. Notre équipe examinera la demande et vous répondra, dans la mesure du possible, sous 7 à 14 jours.",
     closeSuccess: "Revenir au programme",
-    error: "L’envoi n’a pas abouti. Vérifiez votre connexion ou écrivez-nous à contact@creativapoeta.com.",
+    error: "L’envoi n’a pas abouti. Vérifiez votre connexion ou écrivez-nous à contact@creativapoeta.be.",
   },
 };
 
@@ -379,7 +379,7 @@ const en: ImpactCopy = {
     mission: "What is your organization's mission?", beneficiaries: "Who do you support?", verification: "Link that helps verify your work (website or social profile)", needs: "What kind of help could be useful?",
     needOptions: ["New website or landing page", "Website improvement", "Event page", "Form or registration", "Contact organization", "Automation", "Visual identity or materials", "Translation or captions", "AI-enabled solution", "I am not sure yet"],
     problem: "What problem do you face today?", result: "What concrete outcome do you want?", deadline: "Is there an important date? (optional)",
-    representationConsent: "I confirm that I am authorized to represent this organization.", selectionConsent: "I understand that this request does not guarantee selection.", privacyConsent: "I agree that my contact details may be used to answer this request.", privacyLink: "Privacy policy", previous: "Back", next: "Continue", submit: "Send our project", submitting: "Sending…", required: "Please complete the indicated fields.", needsRequired: "Select at least one need.", successTitle: "Your project has arrived.", successText: "Thank you for presenting your mission. Our team will review the request and, where possible, reply within 7 to 14 days.", closeSuccess: "Return to the program", error: "We could not send the request. Check your connection or email contact@creativapoeta.com.",
+    representationConsent: "I confirm that I am authorized to represent this organization.", selectionConsent: "I understand that this request does not guarantee selection.", privacyConsent: "I agree that my contact details may be used to answer this request.", privacyLink: "Privacy policy", previous: "Back", next: "Continue", submit: "Send our project", submitting: "Sending…", required: "Please complete the indicated fields.", needsRequired: "Select at least one need.", successTitle: "Your project has arrived.", successText: "Thank you for presenting your mission. Our team will review the request and, where possible, reply within 7 to 14 days.", closeSuccess: "Return to the program", error: "We could not send the request. Check your connection or email contact@creativapoeta.be.",
   },
 };
 
@@ -491,7 +491,7 @@ const nl: ImpactCopy = {
     mission: "Wat is de missie van uw organisatie?", beneficiaries: "Wie ondersteunt u?", verification: "Link waarmee we uw activiteit kunnen verifiëren (site of sociaal profiel)", needs: "Welke hulp kan nuttig zijn?",
     needOptions: ["Nieuwe website of landingspagina", "Website verbeteren", "Evenementpagina", "Formulier of inschrijvingen", "Contacten organiseren", "Automatisering", "Visuele identiteit of materiaal", "Vertaling of ondertiteling", "AI-oplossing", "Ik weet het nog niet"],
     problem: "Welk probleem ervaart u vandaag?", result: "Welk concreet resultaat wilt u bereiken?", deadline: "Is er een belangrijke datum? (optioneel)",
-    representationConsent: "Ik bevestig dat ik deze organisatie mag vertegenwoordigen.", selectionConsent: "Ik begrijp dat deze aanvraag geen selectie garandeert.", privacyConsent: "Ik ga ermee akkoord dat mijn contactgegevens worden gebruikt om deze aanvraag te beantwoorden.", privacyLink: "Privacybeleid", previous: "Terug", next: "Doorgaan", submit: "Ons project verzenden", submitting: "Verzenden…", required: "Vul de aangeduide velden in.", needsRequired: "Selecteer minstens één behoefte.", successTitle: "Uw project is goed aangekomen.", successText: "Bedankt om uw missie voor te stellen. Ons team bekijkt de aanvraag en antwoordt waar mogelijk binnen 7 tot 14 dagen.", closeSuccess: "Terug naar het programma", error: "De aanvraag kon niet worden verzonden. Controleer uw verbinding of mail contact@creativapoeta.com.",
+    representationConsent: "Ik bevestig dat ik deze organisatie mag vertegenwoordigen.", selectionConsent: "Ik begrijp dat deze aanvraag geen selectie garandeert.", privacyConsent: "Ik ga ermee akkoord dat mijn contactgegevens worden gebruikt om deze aanvraag te beantwoorden.", privacyLink: "Privacybeleid", previous: "Terug", next: "Doorgaan", submit: "Ons project verzenden", submitting: "Verzenden…", required: "Vul de aangeduide velden in.", needsRequired: "Selecteer minstens één behoefte.", successTitle: "Uw project is goed aangekomen.", successText: "Bedankt om uw missie voor te stellen. Ons team bekijkt de aanvraag en antwoordt waar mogelijk binnen 7 tot 14 dagen.", closeSuccess: "Terug naar het programma", error: "De aanvraag kon niet worden verzonden. Controleer uw verbinding of mail contact@creativapoeta.be.",
   },
 };
 

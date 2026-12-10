@@ -40,8 +40,8 @@ export const markets: Record<MarketCode, MarketConfig> = {
     label: "Global",
     defaultLocale: "en",
     locales: ["en", "fr"],
-    domains: ["creativapoeta.com", "www.creativapoeta.com"],
-    email: "contact@creativapoeta.com",
+    domains: ["creativapoeta.be", "www.creativapoeta.be"],
+    email: "contact@creativapoeta.be",
     publicPositioning:
       "A clear digital presence for businesses that want to be easier to find, understand, and contact.",
   },
@@ -50,7 +50,7 @@ export const markets: Record<MarketCode, MarketConfig> = {
     label: "Belgium",
     defaultLocale: "fr",
     locales: ["fr", "nl"],
-    domains: ["be.creativapoeta.com"],
+    domains: ["be.creativapoeta.be"],
     currency: "EUR",
     countryCode: "BE",
     primaryCity: "Bruxelles",
@@ -63,12 +63,12 @@ export const markets: Record<MarketCode, MarketConfig> = {
     label: "France",
     defaultLocale: "fr",
     locales: ["fr"],
-    domains: ["fr.creativapoeta.com"],
+    domains: ["fr.creativapoeta.be"],
     currency: "EUR",
     countryCode: "FR",
     primaryCity: "Paris",
-    // Use the active .com mailbox until the country domain is purchased.
-    email: "contact@creativapoeta.com",
+    // Public contact uses the active Belgian mailbox.
+    email: "contact@creativapoeta.be",
     publicPositioning:
       "Une présence claire pour être mieux compris dans les recherches locales et modernes.",
   },
@@ -77,12 +77,12 @@ export const markets: Record<MarketCode, MarketConfig> = {
     label: "Rwanda",
     defaultLocale: "fr",
     locales: ["kiny", "fr", "en"],
-    domains: ["rw.creativapoeta.com"],
+    domains: ["rw.creativapoeta.be"],
     currency: "RWF",
     countryCode: "RW",
     primaryCity: "Kigali",
-    // Use the active .com mailbox until the country domain is purchased.
-    email: "contact@creativapoeta.com",
+    // Public contact uses the active Belgian mailbox.
+    email: "contact@creativapoeta.be",
     publicPositioning:
       "Uburyo bworoshye bwo gusobanura serivisi no kuboneka aho abakiriya bashakira.",
   },
@@ -91,12 +91,12 @@ export const markets: Record<MarketCode, MarketConfig> = {
     label: "Netherlands",
     defaultLocale: "nl",
     locales: ["nl"],
-    domains: ["nl.creativapoeta.com"],
+    domains: ["nl.creativapoeta.be"],
     currency: "EUR",
     countryCode: "NL",
     primaryCity: "Amsterdam",
-    // Use the active .com mailbox until the country domain is purchased.
-    email: "contact@creativapoeta.com",
+    // Public contact uses the active Belgian mailbox.
+    email: "contact@creativapoeta.be",
     publicPositioning:
       "Een duidelijke online aanwezigheid voor klanten die lokaal en gericht zoeken.",
   },

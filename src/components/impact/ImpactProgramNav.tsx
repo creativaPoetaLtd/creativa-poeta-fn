@@ -39,7 +39,7 @@ const ImpactProgramNav = ({ language }: ImpactProgramNavProps) => {
               {item.label}
             </Link>
           ))}
-          <a className="impact-subnav__support" href="mailto:contact@creativapoeta.com?subject=Soutenir%20Creativa%20Poeta%20Impact">
+          <a className="impact-subnav__support" href="mailto:contact@creativapoeta.be?subject=Soutenir%20Creativa%20Poeta%20Impact">
             <Heart size={15} aria-hidden="true" />{copy.support}
           </a>
         </div>

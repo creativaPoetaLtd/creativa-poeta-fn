@@ -29,7 +29,7 @@ const Contact = () => {
 
   const t = contactLocale[lang] ?? contactLocale["en"];
   const market = getCurrentMarket();
-  const contactEmail = market.email ?? "contact@creativapoeta.com";
+  const contactEmail = market.email ?? "contact@creativapoeta.be";
   const contactPhone = "+32 473 29 71 12";
   const contactPhoneHref = "tel:+32473297112";
   const contactWhatsappHref = "https://wa.me/32473297112"; 

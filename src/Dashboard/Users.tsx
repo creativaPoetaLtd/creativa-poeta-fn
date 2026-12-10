@@ -68,7 +68,7 @@ type AdminForm = {
   permissionsDeny: AdminPermission[];
 };
 
-const sharedMailboxDefaults = ["contact@creativapoeta.com", "contact@creativapoeta.be"];
+const sharedMailboxDefaults = ["contact@creativapoeta.be", "contact@creativapoeta.com"];
 
 const roleDefinitions: Record<AdminRole, { label: string; short: string; powers: string }> = {
   super_admin: {
@@ -734,7 +734,7 @@ export default function Users() {
             fullWidth
             disabled={Boolean(editingUser)}
             value={form.email}
-            placeholder="prenom.nom@creativapoeta.com"
+            placeholder="prenom.nom@creativapoeta.be"
             onChange={(event) => setForm((current) => ({ ...current, email: event.target.value }))}
             sx={{ mb: 2 }}
           />
@@ -760,7 +760,7 @@ export default function Users() {
             multiline
             minRows={3}
             value={form.sharedMailboxes}
-            placeholder="contact@creativapoeta.com\ncontact@creativapoeta.be"
+            placeholder="contact@creativapoeta.be"
             helperText="One common mailbox per line. Do not add staff addresses here; personal mailboxes remain private."
             onChange={(event) => setForm((current) => ({ ...current, sharedMailboxes: event.target.value }))}
             sx={{ mb: 2 }}

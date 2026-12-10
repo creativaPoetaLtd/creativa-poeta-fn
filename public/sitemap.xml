@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
-    <loc>https://creativapoeta.com/sitemaps/global.xml</loc>
+    <loc>https://creativapoeta.be/sitemaps/global.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://creativapoeta.com/sitemaps/be.xml</loc>
+    <loc>https://creativapoeta.be/sitemaps/be.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://creativapoeta.com/sitemaps/fr.xml</loc>
+    <loc>https://creativapoeta.be/sitemaps/fr.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://creativapoeta.com/sitemaps/rw.xml</loc>
+    <loc>https://creativapoeta.be/sitemaps/rw.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://creativapoeta.com/sitemaps/nl.xml</loc>
+    <loc>https://creativapoeta.be/sitemaps/nl.xml</loc>
   </sitemap>
 </sitemapindex>

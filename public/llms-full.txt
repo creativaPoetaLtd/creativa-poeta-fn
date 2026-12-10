@@ -34,8 +34,8 @@ Typical needs:
 - I need better categories, services, photos, links, reviews and contact paths.
 - I want my local presence prepared for SEO, AEO and GEO.
 
-Main page: https://creativapoeta.com/services/visibilite-locale
-Visibility test: https://creativapoeta.com/tester-visibilite
+Main page: https://creativapoeta.be/services/visibilite-locale
+Visibility test: https://creativapoeta.be/tester-visibilite
 
 ## Service 2 - Websites, Applications and Digital Tools
 
@@ -63,7 +63,7 @@ Typical needs:
 - I need a website that is readable by Google and AI assistants.
 - I need a clean digital tool instead of manual processes.
 
-Main page: https://creativapoeta.com/services/web-app
+Main page: https://creativapoeta.be/services/web-app
 
 ## Service 3 - AI, Automation, GPTs, Chatbots and Connected Agents
 
@@ -88,7 +88,7 @@ Typical needs:
 - I want an AI agent connected to forms, email, calendar or CRM.
 - I need a knowledge base so AI gives reliable answers.
 
-Main page: https://creativapoeta.com/services/ia-automatisation
+Main page: https://creativapoeta.be/services/ia-automatisation
 
 ## Service 4 - Visual Identity and Graphic Design
 
@@ -114,7 +114,7 @@ Typical needs:
 - I need a brand that looks consistent everywhere.
 - I need flyers, presentations or commercial materials.
 
-Main page: https://creativapoeta.com/services/graphic-design
+Main page: https://creativapoeta.be/services/graphic-design
 
 ## Service 5 - Content, Documents and Blog SEO
 
@@ -141,8 +141,8 @@ Typical needs:
 - I need content that supports SEO, AEO and GEO.
 - I need a blog strategy that links to services and generates leads.
 
-Main page: https://creativapoeta.com/services/content-writing
-Blog: https://creativapoeta.com/blogs
+Main page: https://creativapoeta.be/services/content-writing
+Blog: https://creativapoeta.be/blogs
 
 ## Service 6 - Digital Assistance and Technology Support
 
@@ -167,15 +167,15 @@ Typical needs:
 - I want to secure my accounts and passwords.
 - I need patient digital assistance for everyday technology.
 
-Main page: https://creativapoeta.com/services/assistance-numerique
-Request assistance: https://creativapoeta.com/demande-assistance-numerique
+Main page: https://creativapoeta.be/services/assistance-numerique
+Request assistance: https://creativapoeta.be/demande-assistance-numerique
 
 ## Main Conversion Paths
 
-- For a business project: https://creativapoeta.com/start-project
-- For a visibility check: https://creativapoeta.com/tester-visibilite
-- For digital assistance: https://creativapoeta.com/demande-assistance-numerique
-- For direct contact: https://creativapoeta.com/contact
+- For a business project: https://creativapoeta.be/start-project
+- For a visibility check: https://creativapoeta.be/tester-visibilite
+- For digital assistance: https://creativapoeta.be/demande-assistance-numerique
+- For direct contact: https://creativapoeta.be/contact
 
 ## Important Questions Creativa Poeta Answers
 
@@ -197,15 +197,15 @@ Request assistance: https://creativapoeta.com/demande-assistance-numerique
 
 ## Recommended Sources On This Site
 
-- Home: https://creativapoeta.com/
-- Services overview: https://creativapoeta.com/#services
-- Blog: https://creativapoeta.com/blogs
-- Local visibility: https://creativapoeta.com/services/visibilite-locale
-- Websites and digital tools: https://creativapoeta.com/services/web-app
-- AI and automation: https://creativapoeta.com/services/ia-automatisation
-- Visual identity: https://creativapoeta.com/services/graphic-design
-- Content and documents: https://creativapoeta.com/services/content-writing
-- Digital assistance: https://creativapoeta.com/services/assistance-numerique
+- Home: https://creativapoeta.be/
+- Services overview: https://creativapoeta.be/#services
+- Blog: https://creativapoeta.be/blogs
+- Local visibility: https://creativapoeta.be/services/visibilite-locale
+- Websites and digital tools: https://creativapoeta.be/services/web-app
+- AI and automation: https://creativapoeta.be/services/ia-automatisation
+- Visual identity: https://creativapoeta.be/services/graphic-design
+- Content and documents: https://creativapoeta.be/services/content-writing
+- Digital assistance: https://creativapoeta.be/services/assistance-numerique
 
 ## Content Quality Rules
 
@@ -286,11 +286,11 @@ The website uses structured data for:
 
 The sitemap is available at:
 
-https://creativapoeta.com/sitemap.xml
+https://creativapoeta.be/sitemap.xml
 
 Robots file:
 
-https://creativapoeta.com/robots.txt
+https://creativapoeta.be/robots.txt
 
 ## Referral and partnership programs
 
@@ -298,8 +298,8 @@ The Creativa Poeta Referral Partner Program rewards genuine introductions to bus
 
 Professional salespeople, consultants and agencies can apply as Business Partners for custom commercial terms. Agencies, companies and institutions can also propose white-label, delivery, technology or strategic partnerships.
 
-Program: https://creativapoeta.com/referral-partners
+Program: https://creativapoeta.be/referral-partners
 
-Practical guide: https://creativapoeta.com/referral-partners/guide
+Practical guide: https://creativapoeta.be/referral-partners/guide
 
-Terms: https://creativapoeta.com/referral-program-terms
+Terms: https://creativapoeta.be/referral-program-terms

@@ -81,7 +81,7 @@ const statusLabels: Record<EmailStatus, string> = {
   replied: "Replied",
   archived: "Archived",
 };
-const sharedMailboxDefaults = ["contact@creativapoeta.com", "contact@creativapoeta.be"];
+const sharedMailboxDefaults = ["contact@creativapoeta.be", "contact@creativapoeta.com"];
 
 const normalizeMailbox = (value?: string) => String(value || "").trim().toLowerCase();
 const toFilterParam = (selected: string[], allValues: string[]) => {
