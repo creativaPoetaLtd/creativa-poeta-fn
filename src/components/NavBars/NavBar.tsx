@@ -21,6 +21,7 @@ import { useAuth } from "../../contexts/useAuth";
 import BurgerButton from "./BurgerButton";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { localizePath } from "../../data/marketRuntime";
+import { isArtVisible } from "../../config/artVisibility";
 
 type MenuService = [string, string, string];
 
@@ -195,12 +196,12 @@ function NavBar() {
       href: localizePath("/impact"),
       featured: true,
     },
-    {
+    ...(isArtVisible ? [{
       label: "Creativa Poeta Art",
       text: lang === "fr" ? "Des œuvres qui ont quelque chose à dire" : lang === "nl" ? "Kunst die iets te vertellen heeft" : "Art with something to say",
       href: localizePath("/art"),
       featured: true,
-    },
+    }] : []),
     {
       label: copy.audit,
       text: copy.auditText,
