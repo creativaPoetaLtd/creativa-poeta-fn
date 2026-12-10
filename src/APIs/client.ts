@@ -67,7 +67,8 @@ export const authRequest = async <T = unknown>(
     return response.data;
   } catch (error) {
     trackApiError(String(config.url || "unknown"), axios.isAxiosError(error) ? error.response?.status : undefined);
-    if (axios.isAxiosError(error) && [401, 403].includes(error.response?.status ?? 0)) {
+    // A forbidden section (403) does not invalidate the authenticated session.
+    if (axios.isAxiosError(error) && error.response?.status === 401) {
       clearAuthSession();
       if (!window.location.pathname.includes("login")) {
         window.location.href = "/secure-admin-login-2024";
