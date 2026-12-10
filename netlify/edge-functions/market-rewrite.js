@@ -1,3 +1,5 @@
+import { ART_PUBLIC_ENABLED } from "../../src/config/publicFeatures.ts";
+
 const hostToMarket = {
   "be.creativapoeta.be": "be",
   "fr.creativapoeta.be": "fr",
@@ -169,6 +171,19 @@ export default async (request, context) => {
     const targetUrl = new URL(request.url);
     targetUrl.hostname = targetHost;
     return Response.redirect(targetUrl.toString(), 301);
+  }
+
+  let decodedPath = url.pathname;
+  try { decodedPath = decodeURIComponent(decodedPath); } catch { /* Leave invalid paths to normal routing. */ }
+  if (!ART_PUBLIC_ENABLED && /^\/+(?:(?:en|fr|nl|rw|kiny)\/+)?art(?:\/|$)/i.test(decodedPath)) {
+    return new Response("Page introuvable.", {
+      status: 404,
+      headers: {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Cache-Control": "no-store",
+        "X-Robots-Tag": "noindex, nofollow",
+      },
+    });
   }
 
   const legacyRedirect = redirectLegacyPath(url);

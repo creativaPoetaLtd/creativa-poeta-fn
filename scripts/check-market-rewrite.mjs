@@ -79,3 +79,17 @@ for (const [oldHost, newHost] of [["creativapoeta.com", "creativapoeta.be"], ["w
 const admin = await run("https://creativapoeta.be/secure-admin-dashboard-2024/cp-art", "Mozilla/5.0");
 assert.equal(admin, undefined);
 console.log("Domain migration redirects preserve paths, queries and administrator access.");
+
+for (const host of ["creativapoeta.be", "be.creativapoeta.be", "fr.creativapoeta.be", "nl.creativapoeta.be", "rw.creativapoeta.be", "creativapoeta.netlify.app", "deploy-preview-35--creativapoeta.netlify.app"]) {
+  for (const path of ["/art", "/art/galerie", "/art/oeuvres/lautre-rive", "/fr/art", "/en/art/selection", "/nl/art/collections", "/rw/art/", "/kiny/art", "/ART", "/%61rt/galerie"]) {
+    const result = await run(`https://${host}${path}?source=visibility`, "Mozilla/5.0");
+    assert(result instanceof Response);
+    assert.equal(result.status, 404, `${host}${path} must remain unpublished`);
+    assert.equal(result.headers.get("x-robots-tag"), "noindex, nofollow");
+  }
+}
+const impact = await run("https://be.creativapoeta.be/impact");
+assert(impact instanceof URL);
+assert.equal(impact.pathname, "/__markets/be/impact/index.html");
+assert.equal(await run("https://creativapoeta.be/secure-admin-dashboard-2024/cp-art"), undefined);
+console.log("Hosted Art pages are hidden; Impact and private administration remain available.");
