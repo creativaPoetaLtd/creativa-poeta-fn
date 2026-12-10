@@ -1975,7 +1975,7 @@ function applyMeta(html, page) {
 
   const injected = `
     <script>document.documentElement.classList.add("cp-js");</script>
-    <link rel="canonical" href="${escapedUrl}" />
+    <link rel="canonical" data-rh="true" href="${escapedUrl}" />
     ${alternateLinks}
     <link rel="alternate" hreflang="x-default" href="${escapedXDefaultUrl}" />
     <style>
